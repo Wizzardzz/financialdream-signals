@@ -1,13 +1,13 @@
 {
-  "signal_date": "2026-11-20",
+  "signal_date": "2026-11-27",
   "leader": "SMH",
   "leader_fund": "CHIP11",
   "invested": false,
   "target": null,
-  "level": 2355.91,
-  "average": 2704.64,
-  "enter_above": 2812.82,
-  "exit_below": 2596.45,
+  "level": 2439.25,
+  "average": 2713.14,
+  "enter_above": 2821.67,
+  "exit_below": 2604.62,
   "changes": [
     {
       "date": "2025-02-28",
@@ -41,5 +41,5 @@
     }
   },
   "fx_source": "ptax",
-  "generated_at": "2026-11-27T21:31:40+00:00"
+  "generated_at": "2026-11-28T20:28:04+00:00"
 }
