@@ -1,13 +1,13 @@
 {
-  "signal_date": "2026-12-04",
+  "signal_date": "2026-12-11",
   "leader": "SMH",
   "leader_fund": "CHIP11",
   "invested": false,
   "target": null,
-  "level": 2509.59,
-  "average": 2723.72,
-  "enter_above": 2832.67,
-  "exit_below": 2614.78,
+  "level": 2451.45,
+  "average": 2730.6,
+  "enter_above": 2839.83,
+  "exit_below": 2621.38,
   "changes": [
     {
       "date": "2025-02-28",
@@ -32,14 +32,14 @@
   ],
   "prices": {
     "CHIP11": {
-      "close": 30.38,
-      "date": "2026-12-09"
+      "close": 29.34,
+      "date": "2026-12-10"
     },
     "NASD11": {
-      "close": 21.26,
-      "date": "2026-12-09"
+      "close": 20.91,
+      "date": "2026-12-10"
     }
   },
-  "fx_source": "fallback",
-  "generated_at": "2026-12-11T06:04:03+00:00"
+  "fx_source": "ptax",
+  "generated_at": "2026-12-12T06:00:40+00:00"
 }
