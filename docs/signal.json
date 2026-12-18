@@ -32,14 +32,14 @@
   ],
   "prices": {
     "CHIP11": {
-      "close": 32.51,
+      "close": 32.79,
       "date": "2026-12-18"
     },
     "NASD11": {
-      "close": 21.89,
+      "close": 21.98,
       "date": "2026-12-18"
     }
   },
   "fx_source": "ptax",
-  "generated_at": "2026-12-18T17:48:02+00:00"
+  "generated_at": "2026-12-18T22:17:56+00:00"
 }
